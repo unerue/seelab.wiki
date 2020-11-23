@@ -13,7 +13,14 @@ class Model(nn.Module):
         return outputs
 ```
 
+변수에 정수
+```python
+num_images: int = 10
+images: List[str] = ['001.jpg', '002.jpg']
 
+num_epochs: int = 3
+step: Tuple[int] = [100, 200, 500]
+```
 ```python
 info_path
 image_dir
