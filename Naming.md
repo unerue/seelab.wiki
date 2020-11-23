@@ -30,3 +30,9 @@ image_ids
 ```cpp
 std::string info_path
 ```
+
+```python
+import numpy as np
+
+box: np.ndarray[np.float64] = np.array([10.1, 20.2, 30.1, 40.2], dtype=np.float64)
+```
