@@ -1,5 +1,9 @@
 ## Git 설정
 
+깃은 working directory, staging area, .git directory 세 가지로 구성
+working directory에는 untracked, tracked, tracked에는 unmodified, modified로 구성
+
+
 ```bash
 git config --list
 git config --global core.editor "code --wait"
@@ -18,30 +22,69 @@ git config --global core.autocrlf input
 
 ```bash
 git init
+git status
+git status -s
 ```
 
-## `branch`로 작업해서 `branch`로 푸쉬해주세요.
+```bash
+git diff
+git diff --staged
 
-## 절대 `master`로 직접 `push`하시면 안됩니다.
+git config --global -e
 
-## 브랜치 관리에 대해 자신이 없으면 `fork`해서 사본 만들어 작업하고 `pull request` 요청해주시기 바랍니다.
+[difftool "vscode"]
+    cmd = code --wait  --diff $LOCAL $REMOTE
 
-## `git`에 궁금한 점 있으시면 연락주세요.
+git difftool
+```
 
 
-## 깃 사용법(Fork해와서 협업)
-1. fork클릭: 하고나면 원본 repository에서 fork: 마스터님꺼에서 내꺼로 복사 함
-2. git remote -v: 주소확인(url)
-3. git remote add upstream url(원본 주소)
-4. git remote -v: 주소다시 확인햇더니 업뎃됨
-5. git fetch upstream
-6. git checkout master
-7. git merge upstream/master 다운받기
-8. 로컬에서 코드수정(git status로 확인)
-9. git add .
-10. git commit -m '설명'
-11. git push
-12. 마스터님께 git pull 리퀘스트하기
-13. 3번으로 돌아가 반복
+```bash
+git add hello.txt
+git add *.json
+git status
+```
 
+```bash
+git rm --cached <file>
+git rm --cached *
+```
+
+```bash
+echo *.pth > .gitignore
+git rm -r --cached .
+```
+
+```bash
+git commit -m "first commit"
+git commit -a -m "second commit"
+git log
+```
+
+# Branch
+
+`GitHub` 마스터에서 `Fork` 후 작업
+
+```bash
+# 주소확인
+git remote -v
+
+# 마스터 Repository url
+git remote add upstream <url>
+
+git remote -v
+git fetch upstream
+git checkout master
+
+git merge upstream/master
+git status
+
+git add .
+git commit -m "<comment>"
+git push
+
+request git pull
+```
+
+https://youtu.be/Z9dvM7qgN9s
 https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
