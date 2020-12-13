@@ -3,7 +3,7 @@
 ```bash
 git config --list
 git config --global core.editor "code --wait"
-git config --global -e"
+git config --global -e
 
 git config --global user.name "your name"
 git config --global user.email "seelab@seelab.com"
