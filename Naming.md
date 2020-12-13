@@ -1,6 +1,6 @@
 ### Naming variables
 
-참고: [PEP8](https://www.python.org/dev/peps/pep-0008/), [Mypy](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html#decorators) 
+참고: [PEP8](https://www.python.org/dev/peps/pep-0008/), [Mypy](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html) 
 
 ```python
 from typing import List, Optional
