@@ -1,10 +1,9 @@
 ### Naming variables
 
-파이썬 코딩 스타일 가이드
+파이썬/C++ 코딩 스타일 가이드
 * [PEP8](https://www.python.org/dev/peps/pep-0008/)
 * [Mypy](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html)
-페이스북 C++ 코딩 스타일 가이드
-* [Facebook](https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md)
+* [Facebook C++](https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md)
 
 ```python
 from typing import List, Optional
