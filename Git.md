@@ -2,7 +2,24 @@
 
 ```bash
 git config --list
+git config --global core.editor "code --wait"
+git config --global -e"
+
+git config --global user.name "your name"
+git config --global user.email "seelab@seelab.com"
 ```
+Windows와 Mac/Linux 사이 line feed(\r\n) 호환성
+Windows는 `true`, Mac/Linux는 `input`
+
+```bash
+git config --global core.autocrlf true
+git config --global core.autocrlf input
+```
+
+```bash
+git init
+```
+
 ## `branch`로 작업해서 `branch`로 푸쉬해주세요.
 
 ## 절대 `master`로 직접 `push`하시면 안됩니다.
