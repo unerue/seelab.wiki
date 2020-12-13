@@ -86,5 +86,6 @@ git push
 request git pull
 ```
 
-https://youtu.be/Z9dvM7qgN9s
-https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
+[얄팍한 코딩사전 Git 강좌](https://youtu.be/FXDjmsiv8fI)
+[드림코딩 엘리](https://youtu.be/Z9dvM7qgN9s)
+[초심자를 위한 Github 협업 튜토리얼 (with 토끼와 거북이)](https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/)
