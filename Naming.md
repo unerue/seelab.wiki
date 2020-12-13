@@ -5,7 +5,6 @@
 * [Mypy](https://mypy.readthedocs.io/en/stable/cheat_sheet_py3.html)
 * [Facebook C++](https://github.com/facebook/hhvm/blob/master/hphp/doc/coding-conventions.md)
 * [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript)
-* 
 
 ```python
 from typing import List, Optional
