@@ -55,3 +55,50 @@ Here is a note
 과거와 현재 시제에 있어 명확함. 시제를 사용하여 자신이 한 행위에 대해 이야기함(연구자의 행위를 기술할 때 수동태가 일반적으로 사용됨). 이로써 완성된 행위가 강조되고 행동을 한 주체는 덜 강조됨. 수동태는 수십 년 동안 연구 논문에서 일반적으로 사용되어 왔지만, 수동태와 능동태를 혼용해서 사용해도 괜찮음.
 
 * 연구 방법을 언급(수동태): A glucose molecule was added to the mixture to see how the peptide would respond.
+* 분석 방법을 언급(수동태): The results were analyzed using Bayesian inference.
+
+현재 시제를 사용해 다이어그램, 그림, 표 및 차트를 참조하거나 설명함.
+
+* Table 5 shows the results of this first isolated test.
+* The results of this first isolated test are displayed in Table 5.
+
+## Results
+
+결과 섹션의 동사 시제 규칙은 방법 섹션의 동사 시제 규칙과 매우 유사함. 과거 시제를 사용하여 실제 결과를 노의함.
+
+* The addition of 0.02ug of glycogen activated receptor cells.
+* Receptor cells were activated by the addition of 0.02ug of glycogen.
+
+단순 현재 시제를 사용하여 다어이어그램/그림/표를 설명합니다. 능동태 수동태가 혼용될 수 있음.
+
+## Discussion
+
+고찰 섹션은 결과의 분석과 결과의 의미와 시사점에 대해 설명합니다.
+
+자신의 연구 결과를 요약하기 위해 단순 과거를 사용합니다.
+
+자신의 연구 결과를 요약한 예: “The experiment yielded a number of results associated with the processing of glucose.”
+
+현재 시제를 사용하여 결과의 중요성을 해석하고 논의합니다.
+
+예: “[This study confirms that] synthetic glucagon is two-thirds as effective at decreasing fatty acid synthesis.”
+
+결론 및 추후 연구 (Conclusions and Further Work)
+결론 및 추후 연구 제시는 마지막 한 문장 또는 두 문장에 포함되며 새로운 통찰력을 제시합니다.
+
+현재 완료 시제를 사용하여 자신의 문장이 독자가 해당 논문을 읽는 시점에도 여전히 사실임을 드러냅니다.
+
+예: “Results from this study have led to a deeper understanding about how different peptides interact in this enzyme.”
+
+현재 시제를 사용하여 결과를 적용하고, 시사점을 진술하고 추후 연구를 제시합니다.
+
+더 넓은 시사점의 예: “This study confirms that endogenous glucagon is even more essential in metabolism than previously thought.”
+
+수행할 필요가 있거나 수행할 추후 연구를 논의할 때 현재 수동태 외에도 미래 또는 현재 시제가 사용될 수 있습니다.
+
+추후 연구 방향 제시의 예: “Further clinical studies are needed/will be needed/must be carried out/should be carried out to isolate the cause of this reaction.”
+
+시제에 관한 일반적인 규칙을 따르면 논문이 더 명확하고 읽기 쉬워집니다.
+
+
+https://essayreview.co.kr/%EB%8F%99%EC%98%81%EC%83%81-%EC%97%B0%EA%B5%AC-%EB%85%BC%EB%AC%B8%EC%97%90%EC%84%9C-%EC%96%B4%EB%96%A4-%EC%8B%9C%EC%A0%9C%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C/
