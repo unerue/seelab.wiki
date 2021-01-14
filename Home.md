@@ -6,3 +6,8 @@
 파이썬 참고자료
 * []()
 * [파이썬 코딩 도장](https://dojang.io/course/view.php?id=7)
+
+VS CODE 셋팅
+```
+"python.linting.flake8Args": ["--config=.flake8"]
+```
