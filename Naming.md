@@ -11,13 +11,14 @@
 스페이스(space)와 탭(tab)을 섞어서 사용하지 않는다. VSCode를 사용할 시 탭의 스페이스 길이는 4이다.
 
 ## 문장의 종료
-한 줄에 하나의 문장만 허용한다. 한 줄은 최대 80자까지지만 파이토치, PyQT 사용 시 flake8 옵션으로 100자까지 늘린다.
+한 줄에 하나의 문장만 허용한다. 한 줄은 최대 79자까지지만 파이토치, PyQT 사용 시 flake8 옵션으로 100자까지 늘린다.
 
 ## 명명 규칙
 ### 클래스 생성 시 파스칼 표기법을 사용한다.
 
 ```python
 class PythonClass(SuperClass) -> None:
+    """This is an example."""
     def __init__(self):
         super().__init__()
         pass    
@@ -30,6 +31,8 @@ SYMBOLIC_CONSTANT: int = 1
 ```
 
 ### 변수와 함수는 스네이크 표기법을 사용한다.
+
+문자열 할당 시 작은따옴표를 사용한다.
 
 ```python
 variable_name: str = ''
@@ -64,6 +67,48 @@ C/C++ 확장 모듈은 밑줄로 시작한다.
 ```python
 # Wrong
 a, b, = 10, 'ten'
+```
+
+```python
+# Correct:
+spam(ham[1], {eggs: 2})
+
+# Wrong:
+spam( ham[ 1 ], { eggs: 2 } )
+
+# Correct:
+foo = (0,)
+
+# Wrong:
+bar = (0, )
+
+# Correct:
+x = 1
+y = 2
+long_variable = 3
+
+# Wrong:
+x             = 1
+y             = 2
+long_variable = 3
+
+```
+
+
+```python
+income = (gross_wages +
+          taxable_interest +
+          (dividends - qualified_dividends) -
+          ira_deduction -
+          student_loan_interest)
+
+income = (
+    gross_wages
+    + taxable_interest
+    + (dividends - qualified_dividends)
+    - ira_deduction
+    - student_loan_interest
+)
 ```
 
 ### 표준 라이브러리와 외부 라이브러리를 구분해 사용한다. 
