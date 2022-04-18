@@ -16,29 +16,98 @@
 ## 명명 규칙
 ### 클래스 생성 시 파스칼 표기법을 사용한다.
 
-```
-class PythonClass(SuperClass):
+```python
+class PythonClass(SuperClass) -> None:
     def __init__(self):
         super().__init__()
         pass    
 ```
 
+### 상수는 대문자 스네이크 표기법을 사용한다.
 
+```python
+SYMBOLIC_CONSTANT: int = 1
+```
 
+### 변수와 함수는 스네이크 표기법을 사용한다.
 
+```python
+variable_name: str = ''
 
-* 전역 변수
-* 선언과 할당
-* 클래스와 생성자
-* 모듈
-* 블록 구문
+def is_variable(variable: List):
+    pass
+```
+
+### 지역변수 또는 private 변수(속성)/함수는 언더바(underbar)로 시작한다.
+
+```python
+_num_images: int = 128
+
+def _is_number(num: Any):
+    pass
+```
+
+## 전역 변수
+^^
+
+## 선언, 할당 그리고 모듈
+### 한 줄에 하나씩만 선언한다. 
+
+```python
+# Wrong
+a, b, = 10, 'ten'
+```
+
+### 표준 라이브러리와 외부 라이브러리를 구분해 사용한다. 
+```
+import os
+from collections import defaultdict
+
+import numpy as np
+```
+
+### 객체의 프로퍼티가 3개 이상이면 개행을 강제한다.
+
+```python
+obj: Dict[str, int] = {'one': 1}
+obj: Dict[str, int] = {
+    'one': 1,
+    'two': 2,
+    'three': 3,
+}
+```
+
+```python
+def function(a: int, b: int, c: int):
+    pass
+```
+
 * 데이터형 확인하기
 * 조건 확인하기
-* 반환하기
+## 반환하기
+
+```python
+def function() -> None:
+    pass
+
+
+def function() -> int:
+    return 1
+```
 * 순회하기
 * 콜백 함수의 스코프
 * 주석
-* 공백
+## 공백
+### 함수와 함수, 클래스와 함수 등 객체들의 사이는 두 칸 공백을 준다.
+
+```python
+def function1():
+    pass
+
+
+def function2():
+    pass
+```
 
 
 
